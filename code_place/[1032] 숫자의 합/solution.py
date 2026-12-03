@@ -1,7 +1,8 @@
 N = int(input())
-A = int(input())
+nums = input()
 total = 0
-for i in range(N):
-    total += A%10
-    A = A//10
+
+for c in nums:
+    total += int(c)
+    
 print(total)
